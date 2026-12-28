@@ -24,10 +24,9 @@ export const site = {
       "https://www.google.com/maps/search/?api=1&query=" +
       encodeURIComponent("Laser Clinic, Av. Anísio Azevedo, 331, 13 de Julho, Aracaju - SE, 49020-243"),
   },
-  // CONFIRMAR com a clínica: horário veio de ficha pública, não do kit.
   hours: [
-    { label: "Segunda a sexta", value: "8h às 19h", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "19:00" },
-    { label: "Sábado", value: "8h às 15h", days: ["Saturday"], opens: "08:00", closes: "15:00" },
+    { label: "Segunda a sexta", value: "8h às 19h30", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "19:30" },
+    { label: "Sábado", value: "8h às 16h", days: ["Saturday"], opens: "08:00", closes: "16:00" },
   ],
 };
 
