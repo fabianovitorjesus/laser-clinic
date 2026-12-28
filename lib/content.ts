@@ -6,6 +6,9 @@
 
 export type Service = { name: string; description: string };
 
+export const servicesIntro =
+  "A Laser Clinic é uma clínica de estética na 13 de Julho, em Aracaju. Aqui você faz depilação a laser, limpeza de pele, massagem relaxante, drenagem linfática e outros cuidados para o rosto e o corpo.";
+
 export const laserPoints: Service[] = [
   {
     name: "Avaliação antes de tudo",
