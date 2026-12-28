@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* Só as cores do kit de marca. As duas últimas são tons claros do creme do cartão. */
+@theme {
+  --color-*: initial;
+  --color-wine: #4b1b30;
+  --color-olive: #40482e;
+  --color-terracotta: #9b5028;
+  --color-moss: #8a8257;
+  --color-mauve: #9d7c74;
+  --color-sand: #e5caa6;
+  --color-khaki: #ccc391;
+  --color-cream: #ede7d0;
+  --color-paper: #f7f2e4;
+
+  --font-display: var(--font-belleza), serif;
+  --font-sans: var(--font-lexend), sans-serif;
+
+  --text-hero: clamp(2.75rem, 1.6rem + 5vw, 5.75rem);
+  --text-hero--line-height: 1;
+  --text-title: clamp(2.125rem, 1.5rem + 2.6vw, 3.75rem);
+  --text-title--line-height: 1.08;
+}
+
+@layer base {
+  html {
+    --gutter: clamp(1.25rem, 5vw, 4rem);
+    scroll-padding-top: 5rem;
+    background: var(--color-paper);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+/* Moldura do kit (TEMPLATE FEED3): dois cantos retos, dois arredondados. */
+@utility leaf-* {
+  border-top-left-radius: --spacing(--value(integer));
+  border-bottom-right-radius: --spacing(--value(integer));
+}
+
+@utility wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: var(--gutter);
+}
+
+/* Painéis que vão até a borda da tela, com o texto alinhado ao wrap. */
+@utility bleed-left {
+  padding-inline: var(--gutter);
+  @variant lg {
+    padding-left: max(var(--gutter), calc(50vw - 40rem + var(--gutter)));
+  }
+}
+@utility bleed-right {
+  padding-inline: var(--gutter);
+  @variant lg {
+    padding-right: max(var(--gutter), calc(50vw - 40rem + var(--gutter)));
+  }
+}
+
+/* Estampa do kit, pintada com a cor de fundo do elemento. */
+@utility estampa {
+  mask: url("/estampa.svg") repeat 0 0 / 6rem auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mark-arm {
+    animation: mark-in 1.4s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .mark-arm-0 { --from: 60px 0; }
+  .mark-arm-1 { --from: 0 60px; }
+  .mark-arm-2 { --from: -60px 0; }
+  .mark-arm-3 { --from: 0 -60px; }
+
+  @keyframes mark-in {
+    from {
+      translate: var(--from);
+      opacity: 0;
+    }
+  }
+}
