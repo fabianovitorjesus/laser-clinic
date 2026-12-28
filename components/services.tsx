@@ -1,4 +1,4 @@
-import { facialServices, laserAreas, laserPoints, manualServices, type Service } from "@/lib/content";
+import { facialServices, laserAreas, laserPoints, manualServices, servicesIntro, type Service } from "@/lib/content";
 import { WhatsAppLink } from "./whatsapp-link";
 
 function ServiceList({ services, className = "" }: { services: Service[]; className?: string }) {
@@ -21,6 +21,7 @@ export function Services() {
         <h2 id="procedimentos-titulo" className="max-w-4xl font-display text-title text-wine">
           Do laser à massagem, o cuidado que o seu momento pede
         </h2>
+        <p className="mt-6 max-w-[40rem] text-lg leading-relaxed">{servicesIntro}</p>
       </div>
 
       <article className="bg-terracotta text-paper">

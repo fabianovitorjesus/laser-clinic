@@ -2,9 +2,9 @@
 
 export const site = {
   name: "Laser Clinic",
-  title: "Laser Clinic | Depilação a laser e estética em Aracaju",
+  title: "Depilação a laser e estética em Aracaju | Laser Clinic",
   description:
-    "Depilação a laser, estética facial e terapias manuais na 13 de Julho, em Aracaju. Agende sua avaliação gratuita pelo WhatsApp.",
+    "Depilação a laser, limpeza de pele, massagem relaxante e drenagem linfática na 13 de Julho, em Aracaju. Agende sua avaliação gratuita pelo WhatsApp.",
   // Troque por NEXT_PUBLIC_SITE_URL na Vercel quando o domínio próprio existir.
   url:
     process.env.NEXT_PUBLIC_SITE_URL ??

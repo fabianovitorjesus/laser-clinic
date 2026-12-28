@@ -6,7 +6,10 @@ export function Hero() {
     <section className="overflow-hidden bg-wine text-cream">
       <div className="wrap grid gap-12 pb-14 pt-10 sm:pt-14 lg:min-h-[calc(100svh-4.5rem)] lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-16 lg:py-14">
         <div>
-          <h1 className="font-display text-hero text-khaki">Menos lâmina. Mais liberdade para viver a sua pele.</h1>
+          <h1 className="text-khaki">
+            <span className="mb-4 block text-lg leading-snug sm:mb-5">Depilação a laser e estética em Aracaju</span>{" "}
+            <span className="block font-display text-hero">Menos lâmina. Mais liberdade para viver a sua pele.</span>
+          </h1>
           <p className="mt-6 max-w-[34rem] text-lg leading-relaxed sm:mt-8">
             Depilação a laser, estética facial e terapias manuais na 13 de Julho, em Aracaju. Tudo começa com uma
             avaliação gratuita, feita para você.

@@ -20,6 +20,10 @@ export function Footer() {
           </a>
           <br />
           {site.address.street}, {site.address.district}
+          <br />
+          {site.address.city}/{site.address.state}, CEP {site.address.zip}
+          <br />
+          WhatsApp {site.phone.label}
         </p>
       </div>
     </footer>
